@@ -1,0 +1,4 @@
+interface:
+  display_name: "BWAI Dot Six"
+  short_description: "Prepare six Dot assignments and measure usage"
+  default_prompt: "Use $dot-six to prepare a six-agent Dot prompt and a quota log for my project."
