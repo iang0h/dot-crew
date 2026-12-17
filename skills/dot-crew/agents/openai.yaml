@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dot Crew"
+  short_description: "Draft prompts for two or six Dot agents"
+  default_prompt: "Use $dot-crew to prepare a Dot prompt for my project and a usage log."
