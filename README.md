@@ -2,7 +2,7 @@
 
 # Dot Crew
 
-**Save one instruction. Use `Pair` to check a draft or `Crew 6` to split a project into six jobs. Ordinary messages stay direct.**
+**Use Dot for the size of the job.** Ask normally for a quick answer, use `Pair` to make and check a draft, or use `Crew 6` to split a bigger task. Want Dot to spot work you haven’t asked for yet? Try the optional [Proactive Work prompt](prompts/proactive-work.md).
 
 | What you type | What Dot is asked to do |
 |---|---|
